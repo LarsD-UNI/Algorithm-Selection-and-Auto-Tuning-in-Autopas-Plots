@@ -1,9 +1,12 @@
 #!/bin/bash
 
+# Directory where this script is located
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
 # Paths (adjust if needed)
 MD_FLEXIBLE_DIR="/home/larsd/dokumente/Master2/AutoPas/build/examples/md-flexible"
 YAML_ROOT="/home/larsd/dokumente/Master2/Algorithm-Selection-and-Auto-Tuning-in-Autopas-Plots/FindingParameters/NumParticles"
-OUTPUT_FILE="${MD_FLEXIBLE_DIR}/simulation_results_NumParticles.txt"
+OUTPUT_FILE="${SCRIPT_DIR}/simulation_results_NumParticles_EL.txt"
 
 # Number of runs per particle count
 RUNS=3
